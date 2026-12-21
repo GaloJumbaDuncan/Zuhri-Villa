@@ -1,0 +1,72 @@
+/* Local photographs, sized for the display area. */
+.hero-image {
+  background-image: linear-gradient(90deg,rgba(3,39,31,.87),rgba(3,39,31,.15) 78%),linear-gradient(0deg,rgba(3,39,31,.45),transparent 55%),url('../public/images/villa/villa-angle-1920.jpg');
+  background-position: center 48%;
+}
+.offer-photo { background-image:url('../public/images/villa/garden-wide-960.jpg'); background-position:center; }
+.feature-pool { background-image:url('../public/images/villa/garden-960.jpg'); background-position:center; }
+.feature-living { background-image:url('../public/images/villa/living-room-960.jpg'); background-position:center; }
+.feature-roof { background-image:url('../public/images/villa/rooftop-lounge-960.jpg'); background-position:center; }
+.page-villa { background-image:url('../public/images/villa/villa-exterior-1920.jpg'); }
+.page-rates { background-image:url('../public/images/villa/dining-table-1920.jpg'); }
+.page-diani { background-image:url('../public/images/villa/garden-wide-1920.jpg'); }
+.page-booking { background-image:url('../public/images/villa/villa-wide-1920.jpg'); }
+.page-policy { background-image:url('../public/images/villa/entrance-1920.jpg'); }
+.room-pool { background-image:url('../public/images/villa/garden-960.jpg'); }
+.room-living { background-image:url('../public/images/villa/living-room-960.jpg'); }
+.room-roof { background-image:url('../public/images/villa/rooftop-terrace-960.jpg'); }
+.place-beach,.place-wildlife,.place-reef,.place-dining { background-image:none; }
+.place-beach { background-color:#347d82; }
+.place-wildlife { background-color:#456647; }
+.place-reef { background-color:#28676d; }
+.place-dining { background-color:#906345; }
+@media(max-width:800px) {
+  .hero-image { background-image:linear-gradient(90deg,rgba(3,39,31,.78),rgba(3,39,31,.2)),linear-gradient(0deg,rgba(3,39,31,.45),transparent 55%),url('../public/images/villa/villa-angle-960.jpg'); }
+  .page-villa { background-image:url('../public/images/villa/villa-exterior-960.jpg'); }
+  .page-rates { background-image:url('../public/images/villa/dining-table-960.jpg'); }
+  .page-diani { background-image:url('../public/images/villa/garden-wide-960.jpg'); }
+  .page-booking { background-image:url('../public/images/villa/villa-wide-960.jpg'); }
+  .page-policy { background-image:url('../public/images/villa/entrance-960.jpg'); }
+}
+[hidden] { display:none !important; }
+.editorial-hero { padding:76px 7.1% 55px; background:#eae9dc; }
+.editorial-hero h1 { font-family:var(--serif); font-weight:500; font-size:clamp(48px,7vw,92px); line-height:1.08; margin:12px 0 20px; }
+.editorial-hero p:not(.eyebrow) { max-width:650px; color:var(--muted); }
+.editorial-body { padding:55px 7.1% 85px; }
+.gallery-filters { display:flex; flex-wrap:wrap; gap:9px; margin-bottom:26px; }
+.gallery-filters button { border:1px solid #b7c0b3; border-radius:24px; background:transparent; color:var(--green); padding:9px 18px; font:inherit; cursor:pointer; }
+.gallery-filters button[aria-pressed=true] { background:var(--green); color:white; border-color:var(--green); }
+.gallery-grid,.journal-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.gallery-card { display:block; }
+.gallery-card img,.journal-card img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; }
+.gallery-card span { display:block; margin-top:7px; font-size:14px; }
+.gallery-dialog { border:0; padding:16px; background:var(--deep); color:white; width:min(1100px,94vw); max-width:94vw; max-height:94vh; }
+.gallery-dialog::backdrop { background:rgba(0,0,0,.8); }
+.gallery-dialog img { display:block; width:100%; max-height:72vh; object-fit:contain; }
+.dialog-controls { display:flex; align-items:center; justify-content:space-between; gap:8px; padding-top:12px; }
+.dialog-controls button { background:transparent; border:1px solid #a8b9b2; color:white; padding:7px 14px; cursor:pointer; font:inherit; }
+.journal-card { background:#eeece1; }
+.journal-card>div { padding:22px; }
+.journal-card h2 { font-family:var(--serif); font-size:26px; font-weight:500; line-height:1.25; margin:10px 0; }
+.journal-card p { color:var(--muted); }
+.article-body,.faq-list { max-width:800px; margin:auto; padding:55px 24px 85px; }
+.article-body>img { width:100%; aspect-ratio:3/2; object-fit:cover; }
+.article-body h2 { font-family:var(--serif); font-size:clamp(27px,4vw,38px); line-height:1.25; font-weight:500; margin:36px 0 10px; }
+.article-body p,.faq-list p { font-size:16px; line-height:1.85; }
+.faq-list details { border-bottom:1px solid #cfd4c9; padding:17px 0; }
+.faq-list summary { cursor:pointer; font-family:var(--serif); font-size:22px; }
+.main-nav a:focus-visible,.gallery-card:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid #b3944b; outline-offset:4px; }
+@media(min-width:901px) { .site-header .main-nav { gap:clamp(12px,2vw,32px); } }
+@media(max-width:900px) {
+  .site-header .menu-toggle { display:flex; }
+  .site-header .main-nav { display:none; position:absolute; top:100%; left:0; right:0; background:var(--sand); padding:20px 7.1%; flex-direction:column; align-items:stretch; gap:0; box-shadow:0 12px 18px #0002; }
+  .site-header .main-nav.open { display:flex; }
+  .site-header .main-nav a { padding:10px 0; }
+  .site-header .main-nav .nav-book { padding:10px 16px; }
+  .gallery-grid,.journal-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:520px) {
+  .gallery-grid,.journal-grid { grid-template-columns:1fr; }
+  .editorial-body { padding:30px 5% 55px; }
+  .dialog-controls { flex-wrap:wrap; }
+}

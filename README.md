@@ -6,7 +6,7 @@ A responsive, multipage static website. Open `index.html` directly in a browser,
 
 - `css/` — shared, page-specific and logo responsive styles
 - `js/` — navigation, WhatsApp enquiry form and small page behaviours
-- `public/images/` — supplied villa offer artwork and logo
+- `public/images/` — villa photographs, offer artwork and logo
 - `public/` — guest and policy PDFs
 - Root HTML pages, favicon and `robots.txt`
 
@@ -18,6 +18,15 @@ A responsive, multipage static website. Open `index.html` directly in a browser,
 - `diani.html` — local area guide
 - `booking.html` — enquiry form that opens WhatsApp with the guest's details
 - `policy.html` — web summary of the supplied cancellation policy
+- `gallery.html` — filterable photo gallery with keyboard-accessible viewer
+- `journal.html` — four vacation planning articles, each on its own page
+- `faq.html` — vacation planning and villa FAQs
+
+## Photos and editorial content
+
+The 18 supplied photographs are stored as local JPEGs at 480, 960 and 1920 pixels wide in `public/images/villa/`. Gallery and journal images use responsive source sets. The original photographs remain in the Downloads folder.
+
+On Windows, run `tools/optimize-photos.ps1` to regenerate the images. The script accepts source and output directory parameters. Run `python tools/build-editorial.py` to regenerate the gallery, journal and FAQ pages after editing their content. The generator also updates shared navigation and footers on the existing pages.
 
 The supplied guest booklet and cancellation policy PDF are in `public/`. The promotional flyer and Zuhri Villas logo are in `public/images/`; the logo is used in the site header/footer and as `favicon.png`. Update the listed WhatsApp number and email in the HTML and `js/script.js` if the contact details change.
 
